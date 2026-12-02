@@ -30,7 +30,7 @@
 | 原始目录 | `Java/27AutoCalculator` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaAutoCalculator`](https://github.com/YuZhangWang/JavaAutoCalculator) |
-| 配套博客 | [Auto Calculator](https://yuzhang.wang/project-java-auto-calculator/) |
+| 配套博客 | [Auto Calculator](https://yuzhang.wang/260-java-auto-calculator/) |
 
 ## 目录结构
 
@@ -146,7 +146,7 @@ import static org.junit.Assert.*;
 
 ## 相关文章
 
-- 博客文章：[Auto Calculator](https://yuzhang.wang/project-java-auto-calculator/)
+- 博客文章：[Auto Calculator](https://yuzhang.wang/260-java-auto-calculator/)
 - GitHub 仓库：[JavaAutoCalculator](https://github.com/YuZhangWang/JavaAutoCalculator)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
